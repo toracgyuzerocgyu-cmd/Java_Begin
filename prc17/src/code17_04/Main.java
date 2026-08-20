@@ -1,0 +1,9 @@
+package code17_04;
+
+import java.io.IOException;
+
+public class Main {
+	public static void main(String[] args) throws IOException {
+		throw new IOException("エラーが発生しました");
+	}
+}
